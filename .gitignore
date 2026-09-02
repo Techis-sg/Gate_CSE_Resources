@@ -1,0 +1,42 @@
+
+# Compiled object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Executables and build output
+*.exe
+*.out
+*.app
+/build/
+/bin/
+/obj/
+
+# Dependency and generated files
+*.d
+*.gch
+*.pch
+*.gcda
+*.gcno
+*.gcov
+
+# Debugging and profiling output
+*.stackdump
+*.prof
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
