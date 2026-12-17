@@ -1,0 +1,330 @@
+https://www.indiabix.com | Aptitude Questions and Answers - IndiaBIX
+https://www.goclasses.in/courses/GATE-CSE--DA-Complete-Course-Combo-65cccbdae4b0d6798976d67f#tableofcontents | GATE CSE + DA Complete Course Combo
+https://gateoverflow.in/categories | Browse categories / GATE Overflow for GATE CSE
+https://edurev.in/software-development-course | Software Development Courses: Tutorials, Projects and Industry Specific
+https://www.geeksforgeeks.org/gate/gate-exam-tutorial/ | GATE Exam Tutorial - GeeksforGeeks
+https://www.youtube.com/playlist?list=PLvTTv60o7qj_tdY9zH7YceES7jfXiZkAz | Engineering Maths : For All Branches | GATE Free Crash Course - YouTube
+https://gist.github.com/madhurimarawat/376ed280655bbd1a8d712741f282a08c | A collection of the best free GATE preparation resources for CSE & Data Science. Contributions are welcome!
+https://themlhub.ai/schedule | GATE DA 2027 Course Schedule & Timetable - The ML Hub | The ML Hub
+https://themlhub.ai/gate-da-course | GATE DA Course 2027 | Online Coaching, Test Series & Mentorship | The ML Hub
+https://www.youtube.com/results?search_query=jay+bansal+gate+da+lectures | jay bansal gate da lectures - YouTube
+https://www.youtube.com/playlist?list=PLP9QrA1KFIX7lWE85Xu2VrVND8gxoHDZu | Probability & Statistics - YouTube
+https://www.youtube.com/playlist?list=PLG9aCp4uE-s1piob_VKgFznKDOIOIf64F | Combinatorics Complete GATE course | Jay Bansal - YouTube
+https://www.youtube.com/playlist?list=PLEbnTDJUr_IfArstDdpNlnyXUaaPxrKZ7 | GATE DA 2024 Paper Solutions | Ravindrababu Ravula | Jay Bansal - YouTube
+https://www.youtube.com/@ravindrababu_ravula | Prof. Ravindrababu Ravula - YouTube
+https://github.com/arjunmnath/books/blob/main/course-curriculum/Eva%20Tardos.pdf | books/course-curriculum/Eva Tardos.pdf at main · arjunmnath/books
+
+https://chatgpt.com/c/6a207232-91d8-8323-9a8a-0346a5f6dda9 | Python Engineer Roadmap
+https://claude.ai/chat/e96119fc-980a-4801-b720-960c427d276d | Comprehensive Python skill revival project - Claude
+https://gemini.google.com/app/868cc095d8fcddcc | Building a Python Data Pipeline Engine - Google Gemini
+
+https://www.learnpython.org | Learn Python - Free Interactive Python Tutorial
+https://www.datacamp.com/courses-all?page=1&duration=20%3A510&technologies=Python&skillLevel=Advanced&skillLevel=Intermediate&topics=Programming | Data, AI, and Cloud Courses | DataCamp
+https://www.geeksforgeeks.org/python/python-projects-beginner-to-advanced/ | Python Projects - Beginner to Advanced - GeeksforGeeks
+https://inventwithpython.com/bigbookpython/ | The Big Book of Small Python Projects - Invent with Python
+https://realpython.com/tutorials/projects/ | Python Projects – Real Python
+https://github.com/vinta/awesome-python | vinta/awesome-python: An opinionated list of Python frameworks, libraries, tools, and resources
+https://awesome-python.com | Awesome Python
+
+https://fullstackopen.com/en/ | Full stack open
+https://www.fullstackpython.com | Full Stack Python
+
+https://www.coursera.org/my-learning?myLearningTab=IN_PROGRESS | Coursera | Online Courses From Top Universities. Join for Free
+https://www.coursera.org/learn/batch-data-pipelines-gcp/ungradedWidget/Awu2B/execute-an-apache-spark-pipeline | Execute an Apache Spark pipeline | Coursera
+https://aiengineeringfromscratch.com/lesson.html?path=phases/00-setup-and-tooling/04-apis-and-keys | APIs & Keys - AI Engineering from Scratch
+https://aieworks.substack.com/p/curriculum-180-day-ai-and-machine | Curriculum : 180-Day AI and Machine Learning Course from Scratch
+https://www.youtube.com/playlist?list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11 | Build a Large Language Model (From Scratch) - YouTube
+https://fullstackdeeplearning.com/llm-bootcamp/ | LLM Bootcamp - The Full Stack
+
+https://www.geeksforgeeks.org | GeeksforGeeks | Your All-in-One Learning Portal
+https://algo.monster/dashboard | AlgoMonster: The Most Structured Way to Prepare for Coding Interviews
+https://algomaster.io | AlgoMaster.io — Master Software Engineering Interviews
+https://leetcode.com | LeetCode - The World's Leading Programming Learning Platform
+https://roadmap.sh/dashboard | Dashboard - roadmap.sh
+
+https://doc.rust-lang.org/rust-by-example/ | Introduction - Rust By Example
+https://doc.rust-lang.org/std/index.html | std - Rust
+https://www.rustfinity.com/tracks | Rust Learning Tracks
+
+https://www.youtube.com/@CoreDumpped/videos | Core Dumped - YouTube
+chrome://contextual-tasks/?udm=50&sourceid=chrome&ccb=1&cs=0&hl=en-US&q=which+job+roles+in+tech+gets+3-4+crore+package+at+junior+levels+itself&mstk=AUtExfCy5zTseVPisTum3cdshKhAM1Lvs6gHDLUeTqlwM5KTXssqny2uSqhjaOgC4RI_tj8Qr8aKiRWT5fQtiV3WvxpiUmrEoyoEMG75ghPz_cxCZD_5EnSDagoOiyIjg_dKARxqGuK0ghiuuv5-oSgcGXD1A7_-ng9wZjY&mtid=Q9IfavurBs2fseMPtuW04AY&sca_esv=651967e9643d063a&sxsrf=ANbL-n4YUJ1Qu2yAScV5oaUgQjAw7VRfyw%3A1780470181778&ei=pdEfau6QL_7WseMP25KEQA&biw=2195.4287109375&bih=1100&uact=5&sclient=gws-wiz-serp&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcgUJ2BMkGGohffaMWGtcCa61PpFgywAnwjURkESRpBo7d9zX9DG_SranU2D0FmswAgtryDVJjKl-KM-vWxLOZu3awUBvTURGcLZkbLH3MOyv1fEXrgewS1HAFZ79qik4_WtaNUBMCR_O5IDKjUSr-zYfO1-Kg-UghHMA1eW0LCnul14pQ&aep=10&ntc=1&aioh=3&csuir=1&chrome_task_id=d203dfa9-282e-4263-ab36-c2b7955b3247 | which job roles in tech gets 3-4 crore package at junior levels itself
+https://www.google.com/search?q=how+does+a+LLm+model+looks+like&sca_esv=651967e9643d063a&sxsrf=ANbL-n4RpiZ1TEMfGy3C5bcCuK5_PFeL7A%3A1780471800516&ei=-Ncfav-bH5eVseMP3d-f8QY&biw=2195&bih=1100&ved=0ahUKEwj_986pxuqUAxWXSmwGHd3vJ24Q4dUDCBA&uact=5&oq=how+does+a+LLm+model+looks+like&gs_lp=Egxnd3Mtd2l6LXNlcnAiH2hvdyBkb2VzIGEgTExtIG1vZGVsIGxvb2tzIGxpa2UyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBEirOVDvBlj6N3ACeAGQAQCYAeEBoAGYKqoBBjAuMjcuNLgBA8gBAPgBAZgCIaAC8SrCAgoQABhHGNYEGLADwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAgQQIxgnwgIQECMYyQIY8AUYgAQYigUYJ8ICCxAAGIAEGIoFGJECwgIKEAAYgAQYigUYQ8ICEBAuGIAEGIoFGEMYxwEY0QPCAggQABiABBixA8ICBRAAGIAEwgIIEC4YgAQYsQPCAgsQABiABBiKBRixA8ICBBAAGAPCAhAQIxjwBRjJAhiABBiKBRgnwgIKEAAYgAQYFBiHAsICBRAhGKABwgIFECEYnwWYAwCIBgGQBg-6BgYIARABGBmSBwYyLjI2LjWgB77aAbIHBjAuMjYuNbgH6irCBwYwLjI5LjTIB0CACAE&sclient=gws-wiz-serp | how does a LLm model looks like - Google Search
+https://github.com/microsoft/ai-for-beginners | microsoft/AI-For-Beginners: 12 Weeks, 24 Lessons, AI for All!
+https://sebastianraschka.com/books/ | Books | Sebastian Raschka, PhD
+https://dataexec.io/p/breaking-into-ai-in-2026-what-anthropic-openai-and-meta-actually-hire-for | Breaking Into AI in 2026: What Anthropic, OpenAI, and Meta Actually Hire For
+https://dataexec.io | Home | Data Exec
+https://arxiv.org/list/cs.AI/recent | Artificial Intelligence
+https://www.rustfinity.com/tracks | Rust Learning Tracks
+https://doc.rust-lang.org/rust-by-example/ | Introduction - Rust By Example
+https://doc.rust-lang.org/std/index.html | std - Rust
+
+https://www.s-j-zhang.com | www.s-j-zhang.com
+https://www.princesinghdev.com | www.princesinghdev.com
+https://www.kashyaap.dev | www.kashyaap.dev
+https://zenwood.studio | zenwood.studio
+https://onur.dev | onur.dev
+https://case.erland.me | case.erland.me
+https://github.com/erlandv/case | github.com/erlandv/case
+https://www.benshih.design | www.benshih.design
+https://dakotasumner.com | dakotasumner.com
+https://github.com/emmabostian/developer-portfolios?tab=readme-ov-file | github.com/emmabostian/developer-portfolios?tab=readme-ov-file
+https://phd.so | phd.so
+https://jackiehu.design | jackiehu.design
+https://www.killerportfolio.com/by/jackie-hu | www.killerportfolio.com/by/jackie-hu
+https://jackiezhang.co.za | jackiezhang.co.za
+
+https://strapi.io | strapi.io
+https://tina.io | tina.io
+https://decapcms.org/docs/intro/ | decapcms.org/docs/intro/
+https://jamstack.org/headless-cms/tinacms/ | jamstack.org/headless-cms/tinacms/
+https://jamstack.org/headless-cms/ | jamstack.org/headless-cms/
+
+https://coreui.io/react/docs/components/icon/ | coreui.io/react/docs/components/icon/
+https://www.ui-layouts.com/components/stacking-card | www.ui-layouts.com/components/stacking-card
+https://react-icons.github.io/react-icons/search/#q=aws | react-icons.github.io/react-icons/search/#q=aws
+https://lineicons.com | lineicons.com
+https://techicons.dev | techicons.dev
+https://mui.com/material-ui/material-icons/?theme=Outlined | mui.com/material-ui/material-icons/?theme=Outlined
+https://fontawesome.com/search | fontawesome.com/search
+https://www.flaticon.com | www.flaticon.com
+https://lucide.dev/icons/ | lucide.dev/icons/
+https://devicon.dev | devicon.dev
+https://tabler.io/icons | tabler.io/icons
+https://heroicons.com | heroicons.com
+https://www.google.com/search?q=Devicon&sourceid=chrome&ie=UTF-8 | www.google.com/search?q=Devicon&sourceid=chrome&ie=UTF-8
+https://www.untitledui.com/react/components | www.untitledui.com/react/components
+https://uiverse.io | uiverse.io
+https://ui.aceternity.com/categories/ui | ui.aceternity.com/categories/ui
+https://reactbits.dev/components/dock | reactbits.dev/components/dock
+https://www.navbar.gallery/style/portfolio | www.navbar.gallery/style/portfolio
+
+https://www.logicerp.com/distribution/auto-parts | www.logicerp.com/distribution/auto-parts
+https://www.horilla.com | www.horilla.com
+https://decentro.tech | decentro.tech
+https://www.jibble.io/face-recognition-attendance-system | www.jibble.io/face-recognition-attendance-system
+https://plaid.com/use-cases/open-finance/ | plaid.com/use-cases/open-finance/
+https://preply.com | preply.com
+https://www.capterra.in/alternatives/174384/plaid | www.capterra.in/alternatives/174384/plaid
+https://www.google.com/search?q=explain+me+business+of+manpower+staffing+agency+taking+government+contracts+through+tenders+and+bidding+and+then+managing+its+employees.&sca_esv=f0473244c20bf584&sxsrf=ANbL-n5P_S0Yq69eXSjlBJ8jRT7ZNKfkTg:1770209550849&ei=DkGDabq2M9eWseMPvOD5uAo&biw=1959&bih=1147&aic=0&ved=0ahUKEwi69dK78L-SAxVXS2wGHTxwHqcQ4dUDCBM&uact=5&oq=explain+me+business+of+manpower+staffing+agency+taking+government+contracts+through+tenders+and+bidding+and+then+managing+its+employees.&gs_lp=Egxnd3Mtd2l6LXNlcnAiiAFleHBsYWluIG1lIGJ1c2luZXNzIG9mIG1hbnBvd2VyIHN0YWZmaW5nIGFnZW5jeSB0YWtpbmcgZ292ZXJubWVudCBjb250cmFjdHMgdGhyb3VnaCB0ZW5kZXJzIGFuZCBiaWRkaW5nIGFuZCB0aGVuIG1hbmFnaW5nIGl0cyBlbXBsb3llZXMuSMmvAlCIGViHngJwCngBkAEBmAHvAaABiXqqAQYxLjk0LjO4AQPIAQD4AQGYAkGgAp5NwgIKEAAYsAMY1gQYR8ICChAAGIAEGEMYigXCAg4QABiABBixAxiDARiKBcICCxAAGIAEGLEDGIMBwgILEAAYgAQYkQIYigXCAg0QABiABBixAxhDGIoFwgIWEC4YgAQYsQMY0QMYQxiDARjHARiKBcICCxAAGIAEGLEDGIoFwgIFEAAYgATCAggQABiABBixA8ICBhAAGBYYHsICBRAAGO8FwgILEAAYgAQYhgMYigXCAggQABiABBiiBMICBRAhGKABwgIFECEYnwXCAggQABgIGA0YHsICBxAhGKABGArCAgUQIRiSA8ICBBAhGBWYAwCIBgGQBgiSBwY3LjU0LjSgB7iIA7IHBjEuNTQuNLgHi03CBwc5LjM2LjIwyAeMAYAIAA&sclient=gws-wiz-serp | www.google.com/search?q=explain+me+business+of+manpower+staffing+agency+taking+government+contracts+through+tenders+and+bidding+and+then+managing+its+employees.&sca_esv=f0473244c20bf584&sxsrf=ANbL-n5P_S0Yq69eXSjlBJ8jRT7ZNKfkTg:1770209550849&ei=DkGDabq2M9eWseMPvOD5uAo&biw=1959&bih=1147&aic=0&ved=0ahUKEwi69dK78L-SAxVXS2wGHTxwHqcQ4dUDCBM&uact=5&oq=explain+me+business+of+manpower+staffing+agency+taking+government+contracts+through+tenders+and+bidding+and+then+managing+its+employees.&gs_lp=Egxnd3Mtd2l6LXNlcnAiiAFleHBsYWluIG1lIGJ1c2luZXNzIG9mIG1hbnBvd2VyIHN0YWZmaW5nIGFnZW5jeSB0YWtpbmcgZ292ZXJubWVudCBjb250cmFjdHMgdGhyb3VnaCB0ZW5kZXJzIGFuZCBiaWRkaW5nIGFuZCB0aGVuIG1hbmFnaW5nIGl0cyBlbXBsb3llZXMuSMmvAlCIGViHngJwCngBkAEBmAHvAaABiXqqAQYxLjk0LjO4AQPIAQD4AQGYAkGgAp5NwgIKEAAYsAMY1gQYR8ICChAAGIAEGEMYigXCAg4QABiABBixAxiDARiKBcICCxAAGIAEGLEDGIMBwgILEAAYgAQYkQIYigXCAg0QABiABBixAxhDGIoFwgIWEC4YgAQYsQMY0QMYQxiDARjHARiKBcICCxAAGIAEGLEDGIoFwgIFEAAYgATCAggQABiABBixA8ICBhAAGBYYHsICBRAAGO8FwgILEAAYgAQYhgMYigXCAggQABiABBiiBMICBRAhGKABwgIFECEYnwXCAggQABgIGA0YHsICBxAhGKABGArCAgUQIRiSA8ICBBAhGBWYAwCIBgGQBgiSBwY3LjU0LjSgB7iIA7IHBjEuNTQuNLgHi03CBwc5LjM2LjIwyAeMAYAIAA&sclient=gws-wiz-serp
+https://www.workstatus.io/time-attendance/facial-recognition-software | www.workstatus.io/time-attendance/facial-recognition-software
+https://www.apisetu.gov.in | www.apisetu.gov.in
+https://kredily.com | kredily.com
+https://www.data.gov.in/apis | www.data.gov.in/apis
+https://napix.gov.in/discover/?search=&sort=10&filter=50&__ncforminfo=P1XaGhl4pUsu8KLWHFtIKObN31yARuiF7r0yZF0sVakAFrsyIkJRKxv9ct7ZTmPxdoFuDMF7Orq4hsT5ZHYcvjXtOYqZjEHLhigMpp1EFXnvbFuBuZQw3zQT_qK9KykLEm-R1L3OnIGqpEpYrlGtinfqkuqYBiWXiNTisjoPBNE%3D | napix.gov.in/discover/?search=&sort=10&filter=50&__ncforminfo=P1XaGhl4pUsu8KLWHFtIKObN31yARuiF7r0yZF0sVakAFrsyIkJRKxv9ct7ZTmPxdoFuDMF7Orq4hsT5ZHYcvjXtOYqZjEHLhigMpp1EFXnvbFuBuZQw3zQT_qK9KykLEm-R1L3OnIGqpEpYrlGtinfqkuqYBiWXiNTisjoPBNE%3D
+https://www.signzy.com | www.signzy.com
+https://www.cashfree.com | www.cashfree.com
+https://www.aiaccountant.com/blog/bank-api-integration-platform-india | www.aiaccountant.com/blog/bank-api-integration-platform-india
+https://withpersona.com/pricing | withpersona.com/pricing
+https://www.google.com/search?q=opensource+persona+liveness+detection+facial+recognition+tool/sdk/package/library&sourceid=chrome&ie=UTF-8 | www.google.com/search?q=opensource+persona+liveness+detection+facial+recognition+tool/sdk/package/library&sourceid=chrome&ie=UTF-8
+https://www.workday.com | www.workday.com
+https://fibery.com | fibery.com
+https://rotacloud.com | rotacloud.com
+https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built | newsletter.pragmaticengineer.com/p/how-claude-code-is-built
+https://graphite.com/guides/ai-code-documentation-automation | graphite.com/guides/ai-code-documentation-automation
+https://openalternative.co/alternatives/mintlify | openalternative.co/alternatives/mintlify
+https://bun.com/docs | bun.com/docs
+https://www.mintlify.com/docs | www.mintlify.com/docs
+https://www.mintlify.com/oss-program | www.mintlify.com/oss-program
+https://www.fumadocs.dev | www.fumadocs.dev
+https://plane.so | plane.so
+https://rube.app/marketplace | rube.app/marketplace
+https://hints.so | hints.so
+https://www.pabbly.com/connect/inr/ | www.pabbly.com/connect/inr/
+https://integrately.com/integrations/apps | integrately.com/integrations/apps
+https://buildship.com | buildship.com
+https://composio.dev/pricing | composio.dev/pricing
+https://rube.app/recipes | rube.app/recipes
+https://linear.app | linear.app
+https://composio.dev/toolkits | composio.dev/toolkits
+https://worklenz.com | worklenz.com
+https://vrite.io | vrite.io
+https://www.gitbook.com | www.gitbook.com
+
+https://margcompusoft.com | margcompusoft.com
+https://help.tallysolutions.com/article/DeveloperReference/integration-capabilities/using_odbc_interface.htm | help.tallysolutions.com/article/DeveloperReference/integration-capabilities/using_odbc_interface.htm
+https://cleartax.in | cleartax.in
+https://webledger.in | webledger.in
+https://github.com/netmanthan | github.com/netmanthan
+https://github.com/netmanthan/tallyzen/blob/main/package.json | github.com/netmanthan/tallyzen/blob/main/package.json
+https://taxone.vyapar.com | taxone.vyapar.com
+https://github.com/frappe/erpnext/blob/develop/README.md | github.com/frappe/erpnext/blob/develop/README.md
+https://www.rajasthantenders.in/quicksearch.aspx?st=qs&o=1&tt=&SerCat=38&SerText=Information+Management+System&tenders=Information+Management+System+tenders | www.rajasthantenders.in/quicksearch.aspx?st=qs&o=1&tt=&SerCat=38&SerText=Information+Management+System&tenders=Information+Management+System+tenders
+https://apps.growthgrids.com/tendergrid/india-live-tenders/state/rajasthan-tenders | apps.growthgrids.com/tendergrid/india-live-tenders/state/rajasthan-tenders
+https://tenderkart.in/state/rajasthan/active | tenderkart.in/state/rajasthan/active
+https://www.tenderdetail.com | www.tenderdetail.com
+https://www.tender247.com | www.tender247.com
+https://www.yodlee.com | www.yodlee.com
+https://www.flowlu.com/pricing/ | www.flowlu.com/pricing/
+https://www.refrens.com/refrens-premium | www.refrens.com/refrens-premium
+https://setu.co | setu.co
+https://taxone.vyapar.com/pricing | taxone.vyapar.com/pricing
+https://www.zoho.com/in/books/ | www.zoho.com/in/books/
+https://www.odoo.com | www.odoo.com
+https://www.greythr.com/unite-marketplace/#learning-&-development | www.greythr.com/unite-marketplace/#learning-&-development
+https://www.microsoft.com/en-in/microsoft-teams/teams-products#xa7343e79f98f45f38a47eb653fe9b134 | www.microsoft.com/en-in/microsoft-teams/teams-products#xa7343e79f98f45f38a47eb653fe9b134
+https://www.rippling.com | www.rippling.com
+https://remote.com | remote.com
+https://shadcn-admin.netlify.app | shadcn-admin.netlify.app
+https://zapier.com/blog/best-employee-management-software/#eddy | zapier.com/blog/best-employee-management-software/#eddy
+https://www.paycor.com | www.paycor.com
+https://gusto.com/go/payroll-041?irclickid=T:LRnr0ySxyZUT3Wv7xYrytDUku0tG39qWC2wY0&irpid=3694325&irgwc=1&afsrc=1 | gusto.com/go/payroll-041?irclickid=T:LRnr0ySxyZUT3Wv7xYrytDUku0tG39qWC2wY0&irpid=3694325&irgwc=1&afsrc=1
+https://www.deel.com/plp/performance/?ssrid=ssr&ssrid=ssr&ssr_partner=yes&ssr_id=0axckptm4g7ths35X8kg09yrg6p6wsrps | www.deel.com/plp/performance/?ssrid=ssr&ssrid=ssr&ssr_partner=yes&ssr_id=0axckptm4g7ths35X8kg09yrg6p6wsrps
+https://zapier.com | zapier.com
+https://connecteam.com/hr-people-management/?ssrid=ssr&ssr_partner=yes&ssr_id=8fmk9ldbuxdck1kjXet24w5ekit50i2ze&ssrid=ssr | connecteam.com/hr-people-management/?ssrid=ssr&ssr_partner=yes&ssr_id=8fmk9ldbuxdck1kjXet24w5ekit50i2ze&ssrid=ssr
+https://www.zoho.com/people/employee-management-system.html?network=g&device=c&keyword=employee%20management%20platform&campaignid=22233417800&creative=732832476696&matchtype=e&adposition=&placement=&adgroup=180153950092&targetid=kwd-302823670541&gad_campaignid=22233417800&gbraid=0AAAAACgHt8y9oPoNOdHKagExE1OYRq8BM | www.zoho.com/people/employee-management-system.html?network=g&device=c&keyword=employee%20management%20platform&campaignid=22233417800&creative=732832476696&matchtype=e&adposition=&placement=&adgroup=180153950092&targetid=kwd-302823670541&gad_campaignid=22233417800&gbraid=0AAAAACgHt8y9oPoNOdHKagExE1OYRq8BM
+https://recruitcrm.io | recruitcrm.io
+https://www.zoho.com/en-in/workplace/?ireft=nhome&src=all-products-phome | www.zoho.com/en-in/workplace/?ireft=nhome&src=all-products-phome
+https://in.adp.com | in.adp.com
+https://darwinbox.com | darwinbox.com
+https://frappe.io/framework | frappe.io/framework
+https://frappe.io/crm | frappe.io/crm
+https://www.timetrex.com/request-demo?trial=1 | www.timetrex.com/request-demo?trial=1
+https://www.focalboard.com | www.focalboard.com
+https://www.atlassian.com/software/jira/features | www.atlassian.com/software/jira/features
+https://coda.io/welcome | coda.io/welcome
+https://www.justworks.com/lp/brand-peo-core?ssr_partner=yes&ssr_id=tw4tkewxlcqg5eboX37k1qhvkd38txeti&ssrid=ssr | www.justworks.com/lp/brand-peo-core?ssr_partner=yes&ssr_id=tw4tkewxlcqg5eboX37k1qhvkd38txeti&ssrid=ssr
+https://learn.microsoft.com/en-us/power-bi/guidance/powerbi-implementation-planning-usage-scenario-managed-self-service-bi?culture=en-us | learn.microsoft.com/en-us/power-bi/guidance/powerbi-implementation-planning-usage-scenario-managed-self-service-bi?culture=en-us
+https://www.microsoft.com/en-us/microsoft-365/enterprise/e5?activetab=pivot:overviewtab#tabs-pill-bar-oc58d2_tab0 | www.microsoft.com/en-us/microsoft-365/enterprise/e5?activetab=pivot:overviewtab#tabs-pill-bar-oc58d2_tab0
+https://superset.apache.org/docs/intro/ | superset.apache.org/docs/intro/
+
+https://codolio.com/dashboard | codolio.com/dashboard
+https://www.geeksforgeeks.org/problem-of-the-day | www.geeksforgeeks.org/problem-of-the-day
+https://leetcode.com/problemset/ | leetcode.com/problemset/
+https://neetcode.io | neetcode.io
+https://www.codechef.com | www.codechef.com
+https://www.interviewbit.com/interview-preparation-kit/study-plan-3-months/ | www.interviewbit.com/interview-preparation-kit/study-plan-3-months/
+https://www.naukri.com/code360/problems?nps=true | www.naukri.com/code360/problems?nps=true
+https://www.hackerrank.com/dashboard | www.hackerrank.com/dashboard
+https://www.hackerearth.com/community/dashboard/ | www.hackerearth.com/community/dashboard/
+
+https://cloudhandbook.substack.com | cloudhandbook.substack.com
+https://www.pluralsight.com/resources/blog?unified-tags=guides&unified-tags=aws | www.pluralsight.com/resources/blog?unified-tags=guides&unified-tags=aws
+https://awsfundamentals.com/blog | awsfundamentals.com/blog
+https://github.com/donnemartin/awesome-aws | github.com/donnemartin/awesome-aws
+https://kodekloud.com/blog/tag/aws/ | kodekloud.com/blog/tag/aws/
+https://substack.com/home | substack.com/home
+https://clist.by | clist.by
+https://ollama.com/library/glm-5.1 | ollama.com/library/glm-5.1
+https://modal.com | modal.com
+https://github.com/Ishan-sinha/DSA-for-SDE-interview | github.com/Ishan-sinha/DSA-for-SDE-interview
+https://blog.bytebytego.com/ep43-how-does-chatgpt-work | blog.bytebytego.com/ep43-how-does-chatgpt-work
+https://poloclub.github.io/transformer-explainer/ | poloclub.github.io/transformer-explainer/
+https://www.cloudflare.com/learning/dns/what-is-dns/ | www.cloudflare.com/learning/dns/what-is-dns/
+https://www.cloudflare.com/learning/ddos/glossary/tcp-ip/ | www.cloudflare.com/learning/ddos/glossary/tcp-ip/
+https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/ | www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/
+https://medium.com/expocomputing/google-l7-system-design-interview-lessons-0b3834fded07 | medium.com/expocomputing/google-l7-system-design-interview-lessons-0b3834fded07
+https://github.com/KalyanM45?tab=repositories | github.com/KalyanM45?tab=repositories
+https://github.com/KalyanKS-NLP?tab=repositories | github.com/KalyanKS-NLP?tab=repositories
+https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer | github.com/bmorelli25/Become-A-Full-Stack-Web-Developer
+https://quickref.me/index.html | quickref.me/index.html
+https://paperguide.ai/chat/3ae85da5-5f5a-4b22-86f1-42cc0eefbe99/ | paperguide.ai/chat/3ae85da5-5f5a-4b22-86f1-42cc0eefbe99/
+https://scispace.com/chat/9cc5a6e9-cdd6-47fb-a2d6-e0eca4d1e366 | scispace.com/chat/9cc5a6e9-cdd6-47fb-a2d6-e0eca4d1e366
+https://www.topcoder.com/thrive/tracks?track=Competitive%20Programming | www.topcoder.com/thrive/tracks?track=Competitive%20Programming
+https://arpitbhayani.me/blogs | arpitbhayani.me/blogs
+https://www.indeed.com/career-advice/finding-a-job/change-career-from-software-engineer | www.indeed.com/career-advice/finding-a-job/change-career-from-software-engineer
+https://www.google.com/search?q=career+pivots+for+software+engineers&sca_esv=f845591e1947aef4&hl=en&sxsrf=ANbL-n5Q8eXkhisYex0kUDGWsdCu2T8TQw:1769591827617&source=hp&ei=E9R5aYjbI86QseMPzqOv8Qw&iflsig=AFdpzrgAAAAAaXniI44VyT5ouvYFg-4dXXspsPYjofWT&oq=pivots+for+software&gs_lp=Egdnd3Mtd2l6IhNwaXZvdHMgZm9yIHNvZnR3YXJlKgIIADIGEAAYFhgeMggQABgWGAoYHjILEAAYgAQYhgMYigUyBRAAGO8FMgUQABjvBTIIEAAYogQYiQVI4z1Q4AhY8TVwBHgAkAEBmAHCAaABgR6qAQQwLjI0uAEDyAEA-AEBmAIboAK8HagCCsICBxAjGCcY6gLCAgoQIxiABBgnGIoFwgILEAAYgAQYkQIYigXCAhEQLhiABBixAxjRAxiDARjHAcICBRAAGIAEwgILEAAYgAQYsQMYgwHCAggQABiABBixA8ICBxAAGIAEGArCAgkQABiABBgKGAvCAgwQABiABBixAxgKGAvCAhIQLhiABBixAxjRAxjHARgKGAvCAg8QABiABBixAxiDARgKGAvCAhAQABiABBixAxiDARiKBRgKwgIKEAAYgAQYQxiKBcICDhAuGIAEGLEDGNEDGMcBwgIFEC4YgATCAg0QABiABBixAxhDGIoFwgIKEC4YgAQYQxiKBcICEBAAGIAEGLEDGEMYgwEYigXCAhAQLhiABBjRAxhDGMcBGIoFwgISEAAYgAQYsQMYQxiKBRhGGPkBwgIKEAAYgAQYRhj5AcICCBAAGAgYDRgemAME8QUoBjNLvLInNpIHBDQuMjOgB-myAbIHBDAuMjO4B6kdwgcGMi4xNi45yAc9gAgA&sclient=gws-wiz | www.google.com/search?q=career+pivots+for+software+engineers&sca_esv=f845591e1947aef4&hl=en&sxsrf=ANbL-n5Q8eXkhisYex0kUDGWsdCu2T8TQw:1769591827617&source=hp&ei=E9R5aYjbI86QseMPzqOv8Qw&iflsig=AFdpzrgAAAAAaXniI44VyT5ouvYFg-4dXXspsPYjofWT&oq=pivots+for+software&gs_lp=Egdnd3Mtd2l6IhNwaXZvdHMgZm9yIHNvZnR3YXJlKgIIADIGEAAYFhgeMggQABgWGAoYHjILEAAYgAQYhgMYigUyBRAAGO8FMgUQABjvBTIIEAAYogQYiQVI4z1Q4AhY8TVwBHgAkAEBmAHCAaABgR6qAQQwLjI0uAEDyAEA-AEBmAIboAK8HagCCsICBxAjGCcY6gLCAgoQIxiABBgnGIoFwgILEAAYgAQYkQIYigXCAhEQLhiABBixAxjRAxiDARjHAcICBRAAGIAEwgILEAAYgAQYsQMYgwHCAggQABiABBixA8ICBxAAGIAEGArCAgkQABiABBgKGAvCAgwQABiABBixAxgKGAvCAhIQLhiABBixAxjRAxjHARgKGAvCAg8QABiABBixAxiDARgKGAvCAhAQABiABBixAxiDARiKBRgKwgIKEAAYgAQYQxiKBcICDhAuGIAEGLEDGNEDGMcBwgIFEC4YgATCAg0QABiABBixAxhDGIoFwgIKEC4YgAQYQxiKBcICEBAAGIAEGLEDGEMYgwEYigXCAhAQLhiABBjRAxhDGMcBGIoFwgISEAAYgAQYsQMYQxiKBRhGGPkBwgIKEAAYgAQYRhj5AcICCBAAGAgYDRgemAME8QUoBjNLvLInNpIHBDQuMjOgB-myAbIHBDAuMjO4B6kdwgcGMi4xNi45yAc9gAgA&sclient=gws-wiz
+https://productschool.com/blog/career-development/alternative-career-options-software-engineers | productschool.com/blog/career-development/alternative-career-options-software-engineers
+https://github.com/mrsaeeddev/free-ai-resources | github.com/mrsaeeddev/free-ai-resources
+https://machinelearningmastery.com | machinelearningmastery.com
+https://super-productivity.com | super-productivity.com
+https://github.com/doocs/leetcode/blob/main/solution/1300-1399/1307.Verbal%20Arithmetic%20Puzzle/README_EN.md | github.com/doocs/leetcode/blob/main/solution/1300-1399/1307.Verbal%20Arithmetic%20Puzzle/README_EN.md
+https://github.com/Developer-Y/cs-video-courses | github.com/Developer-Y/cs-video-courses
+https://www.youtube.com/@javascriptmastery | www.youtube.com/@javascriptmastery
+https://www.youtube.com/@harkirat1 | www.youtube.com/@harkirat1
+https://www.youtube.com/@amigoscode | www.youtube.com/@amigoscode
+https://www.youtube.com/@freecodecamp | www.youtube.com/@freecodecamp
+https://www.youtube.com/@edurekaIN | www.youtube.com/@edurekaIN
+https://www.youtube.com/@SimplilearnOfficial | www.youtube.com/@SimplilearnOfficial
+https://www.youtube.com/@chaiaurcode | www.youtube.com/@chaiaurcode
+https://www.youtube.com/@mitocw | www.youtube.com/@mitocw
+https://www.youtube.com/@3blue1brown | www.youtube.com/@3blue1brown
+https://www.youtube.com/@AsliEngineering | www.youtube.com/@AsliEngineering
+https://www.youtube.com/@gkcs | www.youtube.com/@gkcs
+https://www.youtube.com/@GateSmashers | www.youtube.com/@GateSmashers
+https://www.youtube.com/@abdul_bari | www.youtube.com/@abdul_bari
+https://www.youtube.com/@theavocoder | www.youtube.com/@theavocoder
+https://www.youtube.com/@nesoacademy | www.youtube.com/@nesoacademy
+https://www.youtube.com/@thenewboston | www.youtube.com/@thenewboston
+https://www.youtube.com/@TraversyMedia | www.youtube.com/@TraversyMedia
+https://www.youtube.com/@ZeroToMastery | www.youtube.com/@ZeroToMastery
+https://www.youtube.com/@hnasr | www.youtube.com/@hnasr
+https://railway.com/pricing | railway.com/pricing
+https://aws.amazon.com/free/webapps/ | aws.amazon.com/free/webapps/
+https://www.netlify.com/pricing/ | www.netlify.com/pricing/
+https://vercel.com/pricing | vercel.com/pricing
+https://www.oracle.com/in/cloud/free/ | www.oracle.com/in/cloud/free/
+https://docs.github.com/en/pages | docs.github.com/en/pages
+https://render.com/pricing | render.com/pricing
+https://github.com/topics/learn-java-programming | github.com/topics/learn-java-programming
+https://javaistic.vercel.app/docs/introduction | javaistic.vercel.app/docs/introduction
+https://jenkov.com/tutorials/java/data-types.html | jenkov.com/tutorials/java/data-types.html
+https://dev.java/learn/getting-started/ | dev.java/learn/getting-started/
+https://www.geeksforgeeks.org/java/how-jvm-works-jvm-architecture/ | www.geeksforgeeks.org/java/how-jvm-works-jvm-architecture/
+https://github.com/manjunath5496/Java-Programming-Books/blob/master/java(1).pdf | github.com/manjunath5496/Java-Programming-Books/blob/master/java(1).pdf
+https://hyperskill.org/learn/step/38627 | hyperskill.org/learn/step/38627
+https://www.codecademy.com/learn/java-introduction | www.codecademy.com/learn/java-introduction
+https://blog.dailydoseofds.com | blog.dailydoseofds.com
+https://bytebytego.com/guides/api-web-development/ | bytebytego.com/guides/api-web-development/
+https://www.hellointerview.com/learn | www.hellointerview.com/learn
+https://devinterview.io | devinterview.io
+https://www.placementpreparation.io | www.placementpreparation.io
+https://systemdr.substack.com | systemdr.substack.com
+https://algo.monster/dashboard | AlgoMonster: The Most Structured Way to Prepare for Coding Interviews
+https://codeforces.com/catalog | codeforces.com/catalog
+https://www.spoj.com/problems/classical/ | www.spoj.com/problems/classical/
+https://prepinsta.com/top-150-notout-questions/ | prepinsta.com/top-150-notout-questions/
+https://www.hackerrank.com/auth/signup | www.hackerrank.com/auth/signup
+https://www.codechef.com/skill-tests | www.codechef.com/skill-tests
+https://cses.fi/problemset/ | cses.fi/problemset/
+https://www.tle-eliminators.com/cp-sheet | www.tle-eliminators.com/cp-sheet
+https://www.tryexponent.com | www.tryexponent.com
+https://github.com/ankitvashisht12/100-questions-of-codeforces | github.com/ankitvashisht12/100-questions-of-codeforces
+https://github.com/gamalahmed3265/Codeforces-Problem-Solving | github.com/gamalahmed3265/Codeforces-Problem-Solving
+https://github.com/GauravWalia19/Free-Algorithms-Books/blob/main/Library/src/JAVASCRIPT/A-Common-Sense-Guide-to-Data-Structures-and-Algorithms-Level-Up-Your-Core-Programming-Skills.pdf | github.com/GauravWalia19/Free-Algorithms-Books/blob/main/Library/src/JAVASCRIPT/A-Common-Sense-Guide-to-Data-Structures-and-Algorithms-Level-Up-Your-Core-Programming-Skills.pdf
+https://github.com/Konadu-Akwasi-Akuoko/A-Common-Sense-Guide-to-Data-Structures-And-Algorithms--Book-Summary | github.com/Konadu-Akwasi-Akuoko/A-Common-Sense-Guide-to-Data-Structures-And-Algorithms--Book-Summary
+https://github.com/0bprashanthc/algorithm-books/blob/master/Data%20Structures%20and%20Algorithms%20with%20Python.pdf | github.com/0bprashanthc/algorithm-books/blob/master/Data%20Structures%20and%20Algorithms%20with%20Python.pdf
+https://www.interviewbit.com/javascript-interview-questions/ | www.interviewbit.com/javascript-interview-questions/
+https://github.com/donnemartin/system-design-primer | github.com/donnemartin/system-design-primer
+https://github.com/karanpratapsingh/system-design | github.com/karanpratapsingh/system-design
+https://systemdesignschool.io | systemdesignschool.io
+https://github.com/ashishps1/awesome-system-design-resources | github.com/ashishps1/awesome-system-design-resources
+https://www.techinterviewhandbook.org/software-engineering-interview-guide/ | www.techinterviewhandbook.org/software-engineering-interview-guide/
+https://teachyourselfcs.com/#programming | teachyourselfcs.com/#programming
+https://www.geeksforgeeks.org/java/java/ | www.geeksforgeeks.org/java/java/
+https://www.cse.iitb.ac.in/~br/dugc/curriculum/ugcurriculum08.pdf | www.cse.iitb.ac.in/~br/dugc/curriculum/ugcurriculum08.pdf
+https://www.youtube.com/playlist?list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5 | www.youtube.com/playlist?list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5
+https://www.youtube.com/@GateSmashers/playlists | www.youtube.com/@GateSmashers/playlists
+https://www.youtube.com/playlist?list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc | www.youtube.com/playlist?list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc
+https://github.com/ossu/computer-science | github.com/ossu/computer-science
+https://courses.devopscube.com | courses.devopscube.com
+https://devopscube.com | devopscube.com
+https://learn.microsoft.com/en-us/training/career-paths/data-engineer | learn.microsoft.com/en-us/training/career-paths/data-engineer
+https://www.skills.google/paths/16 | www.skills.google/paths/16
+https://javascript.info | javascript.info
+https://www.fullstackpython.com | Full Stack Python
+https://takeuforward.org | takeuforward.org
+https://chat.z.ai | chat.z.ai
+https://grok.com/c/a8f78477-f223-431b-ade3-e5595aaf31d2 | grok.com/c/a8f78477-f223-431b-ade3-e5595aaf31d2
+https://www.perplexity.ai/search/your-role-senior-software-engi-DfffiJlyQWKZ4_.HNW_WQQ | www.perplexity.ai/search/your-role-senior-software-engi-DfffiJlyQWKZ4_.HNW_WQQ
+https://www.programiz.com/python-programming/online-compiler/ | www.programiz.com/python-programming/online-compiler/
+
+https://rust-lang-rust-73.mintlify.app/introduction | rust-lang-rust-73.mintlify.app/introduction
+https://www.geeksforgeeks.org/rust/introduction-to-rust-programming-language/ | www.geeksforgeeks.org/rust/introduction-to-rust-programming-language/
+https://github.com/labex-labs/rust-free-tutorials | github.com/labex-labs/rust-free-tutorials
+https://github.com/ImplFerris/LearnRust | github.com/ImplFerris/LearnRust
+https://rust-tour.dev | rust-tour.dev
+https://tourofrust.com/03_en.html | tourofrust.com/03_en.html
+https://www.rustfinity.com/practice/rust/challenges/mutable-variables | www.rustfinity.com/practice/rust/challenges/mutable-variables
+https://github.com/rust-lang/rustlings/ | github.com/rust-lang/rustlings/
+https://doc.rust-lang.org/book/ch01-00-getting-started.html | doc.rust-lang.org/book/ch01-00-getting-started.html
+https://rust-lang.guide | rust-lang.guide
+https://google.github.io/comprehensive-rust/ | google.github.io/comprehensive-rust/
+https://www.codecademy.com/learn/rust-for-programmers | www.codecademy.com/learn/rust-for-programmers
+https://learn.onemonth.com/42-best-classes-to-learn-to-code-for-free/ | learn.onemonth.com/42-best-classes-to-learn-to-code-for-free/
+https://tomaszs2.medium.com/5-awesome-typescript-projects-60a6872eb243 | tomaszs2.medium.com/5-awesome-typescript-projects-60a6872eb243
+https://refactoring.guru/design-patterns | refactoring.guru/design-patterns
+https://terminaltrove.com/marchat/ | terminaltrove.com/marchat/
+https://github.com/HayatsCodes/terminal-chat-app | github.com/HayatsCodes/terminal-chat-app
+https://slim.sh | slim.sh
+https://refactoring.fm | refactoring.fm
+https://www.scaler.com/topics/ | www.scaler.com/topics/
